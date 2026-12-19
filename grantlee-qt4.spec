@@ -6,7 +6,7 @@
 Summary:	Qt string template engine based on the Django template system
 Name:		grantlee-qt4
 Version:	0.5.1
-Release:	2
+Release:	3
 Group:		System/Libraries
 License:	LGPLv2+
 Url:		https://www.gitorious.org/grantlee/pages/Home
